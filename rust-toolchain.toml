@@ -1,6 +1,7 @@
-# Pinned to the toolchain used by the closest repository model when this
-# repository was bootstrapped. Move it deliberately in a governed change.
+# Pinned exactly. The family runs the newest stable Rust: 1.100.1 is the
+# stable release rustup dates 2026-11-27. Move it deliberately in a governed
+# change.
 [toolchain]
-channel = "1.98.1"
+channel = "1.100.1"
 components = ["clippy", "rustfmt"]
 profile = "minimal"
