@@ -139,6 +139,16 @@ No crate directory or source file is created in this session.
 | The core gains Tokio, Hyper, rustls, process, filesystem, or clock use | The dependency and boundary checks fail. |
 | A child-facing parser is linked into the supervisor | Refused in review; the parser belongs in the sidecar process. |
 
+## 6. Decision entries
+
+### 2026-12-23: the lock file leaves three published advisories
+
+`serde_json` moves from 1.0.151 to 1.0.157, the first version without
+RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659, and `serde`,
+`serde_core` and `serde_derive` from the yanked 1.0.229 to 1.0.230. Both stay
+inside the manifests' ranges, so no manifest changes, and section 3.4's
+dependency rules are unchanged.
+
 ## Verification
 
 Acceptance proves the workspace layout and dependency direction without adding
