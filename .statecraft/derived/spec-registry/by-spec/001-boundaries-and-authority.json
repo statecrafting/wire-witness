@@ -66,9 +66,10 @@
       }
     ],
     "sectionDigests": {
-      "001-boundaries-authority-and-dependency-layout": "0d39f3353ec514d522958eb6a27b915a8a5145a588cea5ab0af7be307b4dbd0f",
+      "001-boundaries-authority-and-dependency-layout": "877839f9da281ceb544cedac61aaa7eba63d4e8e07f0faad96f6532ee2fd210e",
       "1-purpose": "7858e6b44877bdd0d2c7eb81a99180e6ef064eec342b97be1c8e5485025f5dcb",
       "2-territory": "b25d75cebc7bb98a216426a32690a34aa3dc86509656a12d200eaee48d0fe883",
+      "2026-12-23-the-lock-file-leaves-three-published-advisories": "be3e57268b3d4e5bd6effab2193fc14df5c2bca812960bde9c61a3cec6c16c86",
       "3-1-testimony-never-authority": "8c0ac107c92c85f8289d55ff293022b7de64ef23b3d557c607d11a72d55af99b",
       "3-2-binding-not-correlation": "85372353eb237bb8386e31982930c953c4f7ab1c890afdb184055c9a9836b5cc",
       "3-3-library-plus-isolated-hosts": "20c25a22f6e6656eb25bb3ec818783af5fe38003be8b723eb59f97604e5c6c7b",
@@ -77,6 +78,7 @@
       "3-behavior": "abd63fd23a8e9c188f9b717c03d8179c28169667d4f2ffeff6fd73f597036cd3",
       "4-out-of-scope": "4fde6c7ef8cdbe56131f20da7a0c4c1034823b4d5bfc644773d4837b7d80a30a",
       "5-observable-negative-cases": "241720af069b2ac0d13b58606e066413f13841e9b0b9de87ef2ed75e97bde6bd",
+      "6-decision-entries": "34f0c2c0336584224acbbaf3d0046465fc3ebdd7306caec1ac3e24ba41ea88b1",
       "verification": "c1171d9ad818cc6e9058813ef132b8c06fe5722510532f98a2284e12cf6c72e7"
     },
     "sectionHeadings": [
@@ -91,6 +93,8 @@
       "3.5 Ecosystem responsibilities",
       "4. Out of scope",
       "5. Observable negative cases",
+      "6. Decision entries",
+      "2026-12-23: the lock file leaves three published advisories",
       "Verification"
     ],
     "specPath": "specs/001-boundaries-and-authority/spec.md",
@@ -98,6 +102,6 @@
     "summary": "Defines wire-witness as a library plus isolated hosts that capture provider wire exchanges and produce testimony without granting authority. Assigns ecosystem responsibilities, fixes the three-crate dependency layout, and reserves captured-output training, hosting, and publication to the owner.\n",
     "title": "Boundaries, authority, and dependency layout"
   },
-  "shardHash": "12ae12bd0c2924d44575d17d9be05f5a803f7d56ffbb3db82a7babda33605c89",
+  "shardHash": "5a7a085a60f229e660fdb92104305c3661ee3705aac51cdb6feb83ebe333c9ea",
   "specVersion": "1.11.0"
 }
