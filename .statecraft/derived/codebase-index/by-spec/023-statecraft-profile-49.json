@@ -1,0 +1,15 @@
+{
+  "mapping": {
+    "amends": [
+      "022-statecraft-profile-29"
+    ],
+    "dependsOn": [
+      "022-statecraft-profile-29"
+    ],
+    "implementingPaths": [],
+    "specId": "023-statecraft-profile-49",
+    "specStatus": "approved"
+  },
+  "schemaVersion": "1.3.0",
+  "shardHash": "c1034979963de1e0a9c0591a28ce3eb3227cd7ed3ea67bb3eef953bbae68c60f"
+}

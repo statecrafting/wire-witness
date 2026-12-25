@@ -1,0 +1,68 @@
+{
+  "record": {
+    "amends": [
+      "022-statecraft-profile-29"
+    ],
+    "amendsVerification": [
+      "022-statecraft-profile-29"
+    ],
+    "created": "2026-12-25",
+    "declaresAcceptance": true,
+    "dependsOn": [
+      "022-statecraft-profile-29"
+    ],
+    "id": "023-statecraft-profile-49",
+    "implementation": "complete",
+    "obligations": [
+      {
+        "anchor": "3-behavior",
+        "id": "R-1",
+        "kind": "requirement",
+        "text": "The setup profile is github-actions-rust revision 49, applied only through Statecraft's plan-bound apply; no managed file is edited by hand."
+      },
+      {
+        "anchor": "3-behavior",
+        "id": "R-2",
+        "kind": "requirement",
+        "text": "Every check spec 022 keeps required stays required, and the engine pin stays spec-spine 0.32.0."
+      },
+      {
+        "anchor": "3-behavior",
+        "id": "R-3",
+        "kind": "requirement",
+        "text": "The recorded policy names the owner's signing key, so a reserved act needs the owner's signature over the pull request's head beside the environment approval."
+      },
+      {
+        "anchor": "verification",
+        "id": "V-1",
+        "inputs": [
+          "specs/023-statecraft-profile-49/spec.md"
+        ],
+        "kind": "verification",
+        "text": "Profile, pin, owner key and boundary checks below pass, with the gate."
+      }
+    ],
+    "sectionDigests": {
+      "023-adopt-statecraft-profile-49": "b8ada554d7f8274595141d0ea6a76b413a7ca910711a5b071b8b0b6b87b4c707",
+      "1-purpose": "be1bb7f6c1daa7ead3c90cb7a84762bdbdbb9935b3c96f4bcc0556b2c3d8c9a0",
+      "2-territory": "2b6bf4eacdd7eb4e67f2ee825b940d078efeec0ae440f554acb82d082ccbfb4b",
+      "3-behavior": "b445de7b72cbee8aad5fb0fab43b7f4ce5e9d4bfd3f0094b6fa9a28eda88a07a",
+      "4-out-of-scope": "45441da67a432772b38916ccd24dd15fe88cf34f8bfbe9e334344303a06bf234",
+      "verification": "82af7565b4cbc49082767dfceec6fe7ddd046aa762a611775e1d0015eacff61e"
+    },
+    "sectionHeadings": [
+      "023: Adopt Statecraft profile 49",
+      "1. Purpose",
+      "2. Territory",
+      "3. Behavior",
+      "4. Out of scope",
+      "Verification"
+    ],
+    "specPath": "specs/023-statecraft-profile-49/spec.md",
+    "status": "approved",
+    "summary": "Moves the setup profile from github-actions-rust revision 29 to 49 through the plan-bound render. The judging jobs take their tools from the base commit or a verified release, and the owner's reserved acts carry their signature. The pin does not move, and no policy path changes.\n",
+    "title": "Adopt Statecraft profile 49"
+  },
+  "shardHash": "c1034979963de1e0a9c0591a28ce3eb3227cd7ed3ea67bb3eef953bbae68c60f",
+  "specVersion": "1.11.0"
+}
