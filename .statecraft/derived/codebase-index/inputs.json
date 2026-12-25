@@ -4,10 +4,10 @@
       "contentHash": "07a5e0d4febe61062544dab0bb98cf2a8cc4b7b661d76837d6d293b951b41209"
     },
     ".github/workflows/statecraft-ai-review.yml": {
-      "contentHash": "9d1d393c53fb4a24308914b267bf0da5727e3e0a5ef8e5ad0e1e2c476432ee32"
+      "contentHash": "78e309a06bde7db9080e61bbabc585aa8b211be309233cde6308c74af8cbd9d4"
     },
     ".github/workflows/statecraft-ci.yml": {
-      "contentHash": "7c84fe676c323b496bda0c3ced326256d39b90356faf5ea894867ebc78fb39b9"
+      "contentHash": "22ded16afbbe391bcdaa1d5719371b10ae9fcba067d788947945234541a74786"
     },
     ".github/workflows/wire-witness-boundaries.yml": {
       "contentHash": "32022e73197e23336c4b6044def9838a0f8a9f45eba6410c9bbbd60cf5e00e4e"
@@ -46,22 +46,22 @@
       "contentHash": "832b35a477ba408c85d343210224d7de8e2ef2858ee3f44ba6c57e02ffaaa9c8"
     },
     "scripts/statecraft/ai-review.sh": {
-      "contentHash": "c3077dc84c94384e450e68e6e5c6a496c5cfaf4fb3e38d7c7062bdb63d34cb73"
+      "contentHash": "0b3588ae003797f36da38bb831a92a7a0f05e29c8280cdccd7ac2beba4e30e40"
     },
     "scripts/statecraft/ci-gate.sh": {
-      "contentHash": "ecb94afb9aee3b9bc4d8a4af41c81c1d3080c773d25dfbebf4aea39c472d5ba7"
+      "contentHash": "4f924f5adfcb86389eab2418deef7edeea33e6e0e425111fd534095cfe2433e4"
     },
     "scripts/statecraft/gate.sh": {
-      "contentHash": "aadf9c99d56c90ed44b6d97c4389af560315b3fff87c599ddd28538c79beca67"
+      "contentHash": "5d494d8c346c76325f4b4851219cefcc806454585b385fd1de74be147648ce90"
     },
     "scripts/statecraft/guard-policy-files.sh": {
-      "contentHash": "2032975245eeb1191fcba014205ec039d2b42bd3c7176cc45d50ffac7c38a872"
+      "contentHash": "a71698894731d4b1a20d3df5b69630d7e7e0baf90313e95d001adf9d6060d0d3"
     },
     "scripts/statecraft/install-spec-spine.sh": {
-      "contentHash": "84b47267a11b215a4f4b2757d562a1d70e31f9b24cb53683ecfee42bea7e01e9"
+      "contentHash": "9f45c553555a6cb15c36001f1ea9561d26cfacb4d1cb965648571b3fa9db67e5"
     },
     "scripts/statecraft/verify-action-pins.sh": {
-      "contentHash": "8aebf38c047442ca564988ae1df3ec3c74faf028d8c8dcd6da6c759bbd9139de"
+      "contentHash": "9d5bf2fd453f9c3ad4c3b0b35d52baf9892a23b549bb66ad349f807a3369e436"
     },
     "spec-spine.toml": {
       "contentHash": "2ff9d9badb50fe25dbbea8b7d331da4d5990841698022600c529708431e40de3"
