@@ -1,0 +1,78 @@
+{
+  "record": {
+    "amends": [
+      "023-statecraft-profile-49"
+    ],
+    "amendsVerification": [
+      "023-statecraft-profile-49"
+    ],
+    "created": "2026-12-26",
+    "declaresAcceptance": true,
+    "dependsOn": [
+      "019-statecraft-profile-28",
+      "023-statecraft-profile-49"
+    ],
+    "id": "024-statecraft-profile-51",
+    "implementation": "in-progress",
+    "obligations": [
+      {
+        "anchor": "3-behavior",
+        "id": "R-1",
+        "kind": "requirement",
+        "text": "The setup profile is github-actions-rust revision 51, applied only through Statecraft's plan-bound apply; no managed file is edited by hand."
+      },
+      {
+        "anchor": "3-behavior",
+        "id": "R-2",
+        "kind": "requirement",
+        "text": "The engine pin, the installed engine and the recorded producer all agree at spec-spine 0.33.0."
+      },
+      {
+        "anchor": "3-behavior",
+        "id": "R-3",
+        "kind": "requirement",
+        "text": "Every check spec 023 keeps required stays required, and the recorded policy still names the owner's signing key."
+      },
+      {
+        "anchor": "verification",
+        "id": "V-1",
+        "inputs": [
+          "specs/024-statecraft-profile-51/spec.md"
+        ],
+        "kind": "verification",
+        "text": "Profile, pin, owner key and boundary checks below pass, with the gate."
+      }
+    ],
+    "refines": [
+      {
+        "aspect": "exact-governance-engine-pin",
+        "unit": {
+          "kind": "file",
+          "path": "spec-spine.toml"
+        }
+      }
+    ],
+    "sectionDigests": {
+      "024-adopt-statecraft-profile-51-and-spec-spine-0-33": "eae52930a38e143f68731e9335f386fd9dc31231ec1fdb7f66a3a367b1e72a8f",
+      "1-purpose": "d03a5a1fef82344b24109a1e592fc7f9308706044e777962082386ff05f877f0",
+      "2-territory": "9488ffca6856796f953b125710036952c19ee1054357159687d9a593fcd928e1",
+      "3-behavior": "033cfdc7f21dce44531b8b84b034c27753b9c89a103e149156b605a744034fa1",
+      "4-out-of-scope": "c31d99713dd9b0fd501765ecfe5cae06333948019d6481a16d2f5b87c4b76b08",
+      "verification": "94b5aab029094836741f35ac2199ea36ea735854ec589feaf3b0f00c2913f327"
+    },
+    "sectionHeadings": [
+      "024: Adopt Statecraft profile 51 and spec-spine 0.33",
+      "1. Purpose",
+      "2. Territory",
+      "3. Behavior",
+      "4. Out of scope",
+      "Verification"
+    ],
+    "specPath": "specs/024-statecraft-profile-51/spec.md",
+    "status": "approved",
+    "summary": "Moves the exact engine pin from 0.32.0 to 0.33.0 and the setup profile from github-actions-rust revision 49 to 51, in two pull requests: first the pin, with this spec; then the plan-bound profile render, which changes no policy path. The owner's signature may then name the content of a change.\n",
+    "title": "Adopt Statecraft profile 51 and spec-spine 0.33"
+  },
+  "shardHash": "2c139083bd5969514fbff9c5c290fd0bc292cb56d6a62b0a36919f7e4e6fef22",
+  "specVersion": "1.11.0"
+}
