@@ -2,7 +2,7 @@
 id: "024-statecraft-profile-51"
 title: "Adopt Statecraft profile 51 and spec-spine 0.33"
 status: approved
-implementation: in-progress
+implementation: complete
 created: "2026-12-26"
 summary: >
   Moves the exact engine pin from 0.32.0 to 0.33.0 and the setup profile from
@@ -75,6 +75,13 @@ the plan renders. The compiler's output for this spec under
 ## 4. Out of scope
 
 Remote settings, release and publication.
+
+## 5. Implementation record
+
+**2026-12-26.** The pin landed first. The released statecraft-cli 0.4.0 then
+rendered revision 51, renderer identity
+`832b33119b0193d584c5188042b8fa203e8303e9aee2353ce95b60fe66b5b723`, plan
+`setup-upgrade:64f71b1847541c2b81c90b788a229cb4e2b9371d505049f9dc589987a51418be`.
 
 ## Verification
 
